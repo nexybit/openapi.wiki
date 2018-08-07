@@ -73,8 +73,7 @@
 ### Response
 * (  Element  |  Type  |  Description  )
 
-<pre><code>
-[
+<pre><code>[
     [
         1529280000000,
         "0.001000000000",
@@ -223,20 +222,16 @@
 
 ### Response
 * (  Element  |  Type  |  Description  )
-  * status  |  String  |  status
-  * message  |  String  |  message
-  * timestamp  |  Long  |  response time
-  * content  |  Object  |  
-  * content.spotCodeBatchD  |  Object  |  
-  * content.spotCodeBatchD.market  |  List of Objects  | 
-  * content.spotCodeBatchD.market.symbol  |  List of Objects  | 
-  * content.spotCodeBatchD.market.symbol.symbol  |  String  | 
-  * content.spotCodeBatchD.market.symbol.reference_currency  |  String  | 
-  * content.spotCodeBatchD.market.symbol.trade_currency  |  String  | 
-  * content.spotCodeBatchD.market.symbol.ticker_unit  |  String  | 
-  * content.spotCodeBatchD.market.symbol.quantity_unit  |  String  | 
-  * content.spotCodeBatchD.market.symbol.minimum_trade_amount  |  String  | 
-  * content.spotCodeBatchD.market.symbol.decimal_point  |  String  | 
+  * spotCodeBatchD  |  Object  |  
+  * spotCodeBatchD.market  |  List of Objects  | 
+  * spotCodeBatchD.market.symbol  |  List of Objects  | 
+  * spotCodeBatchD.market.symbol.symbol  |  String  | 
+  * spotCodeBatchD.market.symbol.reference_currency  |  String  | 
+  * spotCodeBatchD.market.symbol.trade_currency  |  String  | 
+  * spotCodeBatchD.market.symbol.ticker_unit  |  String  | 
+  * spotCodeBatchD.market.symbol.quantity_unit  |  String  | 
+  * spotCodeBatchD.market.symbol.minimum_trade_amount  |  String  | 
+  * spotCodeBatchD.market.symbol.decimal_point  |  String  | 
 
 <pre><code>{
     "spotCodeBatchD": {
@@ -338,17 +333,15 @@
   * date_ms  |  String  |  date_ms
   * tid  |  String  |  tid
 
-<pre><code>{
-    [
-        {
-            "symbol": "EXC/BTC",
-            "side": "buy",
-            "price": "0.00000046000000000000",
-            "quantity": "100000.00000000000000000000",
-            "date": 1532324449,
-            "date_ms": 1532324449000,
-            "tid": "999999999"
-        },
-        ...
-    ]
-}</code></pre>
+<pre><code>[
+    {
+        "symbol": "EXC/BTC",
+        "side": "buy",
+        "price": "0.00000046000000000000",
+        "quantity": "100000.00000000000000000000",
+        "date": 1532324449,
+        "date_ms": 1532324449000,
+        "tid": "999999999"
+    },
+    ...
+]</code></pre>

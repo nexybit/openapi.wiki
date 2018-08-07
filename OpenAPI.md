@@ -30,36 +30,28 @@
 
 ### Response
 * (  Element  |  Type  |  Description  )
-  * status  |  String  |  status
-  * message  |  String  |  message
-  * timestamp  |  Long  |  response time
-  * content.symbol  |  String  |  symbol
-  * content.changeTime  |  Long  |  change time
-  * content.asks  |  List<List<BigDecimal>>  |  asks
-  * content.bids  |  List<List<BigDecimal>>  |  bids
+  * symbol  |  String  |  symbol
+  * changeTime  |  Long  |  change time
+  * asks  |  List<List<BigDecimal>>  |  asks
+  * bids  |  List<List<BigDecimal>>  |  bids
 
 <pre><code>{
-    "status": 200,
-    "message": "ok",
-    "timestamp": 1532917406735,
-    "content": {
-        "symbol": "EXC/BTC",
-        "changeTime": 0,
-        "asks": [
-            [
-                "0.00000085",
-                "100000.000"
-            ],
-            ...
+    "symbol": "EXC/BTC",
+    "changeTime": 0,
+    "asks": [
+        [
+            "0.00000085",
+            "100000.000"
         ],
-        "bids": [
-            [
-                "0.00000046",
-                "100000.000"
-            ],
-            ...
-        ]
-    }
+        ...
+    ],
+    "bids": [
+        [
+            "0.00000046",
+            "100000.000"
+        ],
+        ...
+    ]
 }</code></pre>
 
 ***
@@ -80,28 +72,21 @@
 
 ### Response
 * (  Element  |  Type  |  Description  )
-  * status  |  String  |  status
-  * message  |  String  |  message
-  * timestamp  |  Long  |  response time
-  * content  |  Object  |  content
 
-<pre><code>{
-    "status": 200,
-    "message": "ok",
-    "timestamp": 1532397456939,
-    "content": [
-        [
-            1529280000000,
-            "0.001000000000",
-            "0.002000000000",
-            "0.001000000000",
-            "0.002000000000",
-            "100",
-            0
-        ],
-        ...
-    ]
-}</code></pre>
+<pre><code>
+[
+    [
+        1529280000000,
+        "0.001000000000",
+        "0.002000000000",
+        "0.001000000000",
+        "0.002000000000",
+        "100",
+        0
+    ],
+    ...
+]
+</code></pre>
 
 ***
 
@@ -113,67 +98,114 @@
 
 **QUERY PARAMS**
 * (  Element  |  Type  |  Description  |  M/O  |  Ex  )
-  * symbol  |  String  |  symbol  |  M  |  EXC/BTC
+  * symbol  |  String  |  symbol  |  O  |  EXC/BTC
 
 **Request URL Example**
 <pre><code>https://api.nexybit.com/api/spot/v1/markets?symbol=EXC/BTC</code></pre>
 
 ### Response
 * (  Element  |  Type  |  Description  )
-  * status  |  String  |  status
-  * message  |  String  |  message
-  * timestamp  |  Long  |  response time
-  * content  |  List of Objects  |  
-  * content.symbol  |  String  |  symbol
-  * content.trade_amount  |  String  |  trade_amount
-  * content.h24_trade_amount  |  String  |  h24_trade_amount
-  * content.previous_closing_price  |  String  |  previous_closing_price
-  * content.last_price |  String  |  last_price
-  * content.open_price  |  String  |  open_price
-  * content.high_price  |  String  |  high_price
-  * content.low_price  |  String  |  low_price
-  * content.transition_rate  |  String  |  transition_rate
+  * symbol  |  String  |  symbol
+  * trade_amount  |  String  |  trade_amount
+  * h24_trade_amount  |  String  |  h24_trade_amount
+  * previous_closing_price  |  String  |  previous_closing_price
+  * last_price |  String  |  last_price
+  * open_price  |  String  |  open_price
+  * high_price  |  String  |  high_price
+  * low_price  |  String  |  low_price
+  * transition_rate  |  String  |  transition_rate
 
-<pre><code>{
-    "status": 200,
-    "message": "ok",
-    "timestamp": 1529042227627,
-    "content": [
-        {
-            "symbol": "ETH/BTC",
-            "trade_amount": "1500.30000000000000000000",
-            "h24_trade_amount": "700.20000000000000000000",
-            "previous_closing_price": "0.090000000000",
-            "last_price": "0.001000000000",
-            "open_price": "0.090000000000",
-            "high_price": "0.090000000000",
-            "low_price": "0.001000000000",
-            "transition_rate": "-98.88888888888888888888888888888888900"
-        },
-        {
-            "symbol": "EXC/BTC",
-            "trade_amount": "0",
-            "h24_trade_amount": "0",
-            "previous_closing_price": "0",
-            "last_price": "0",
-            "open_price": "0",
-            "high_price": "0",
-            "low_price": "0",
-            "transition_rate": "0"
-        },
-        {
-            "symbol": "EXC/ETH",
-            "trade_amount": "197.000",
-            "h24_trade_amount": "7.000",
-            "previous_closing_price": "0.000900000000",
-            "last_price": "0.020000000000",
-            "open_price": "0.000900000000",
-            "high_price": "0.020000000000",
-            "low_price": "0.000900000000",
-            "transition_rate": "2122.22222222222222222222222222222200"
-        }
-    ]
-}</code></pre>
+<pre><code>[
+    {
+        "symbol": "NXY/BTC",
+        "trade_amount": "0",
+        "h24_trade_amount": "0",
+        "previous_closing_price": "0",
+        "last_price": "0",
+        "open_price": "0",
+        "high_price": "0",
+        "low_price": "0",
+        "transition_rate": "0"
+    },
+    {
+        "symbol": "EXC/BTC",
+        "trade_amount": "1881232.1980",
+        "h24_trade_amount": "0",
+        "previous_closing_price": "0.000000900000",
+        "last_price": "0.000000900000",
+        "open_price": "0",
+        "high_price": "0",
+        "low_price": "0",
+        "transition_rate": "0"
+    },
+    {
+        "symbol": "EXC/ETH",
+        "trade_amount": "25952366.547",
+        "h24_trade_amount": "0",
+        "previous_closing_price": "0.000000070000",
+        "last_price": "0.000000070000",
+        "open_price": "0",
+        "high_price": "0",
+        "low_price": "0",
+        "transition_rate": "0"
+    },
+    {
+        "symbol": "KVN/ETH",
+        "trade_amount": "4",
+        "h24_trade_amount": "0",
+        "previous_closing_price": "0.001000000000",
+        "last_price": "0.001000000000",
+        "open_price": "0",
+        "high_price": "0",
+        "low_price": "0",
+        "transition_rate": "0"
+    },
+    {
+        "symbol": "ATM/ETH",
+        "trade_amount": "286716.403",
+        "h24_trade_amount": "1000",
+        "previous_closing_price": "0.000000140000",
+        "last_price": "0.000000330000",
+        "open_price": "0.000000280000",
+        "high_price": "0.000000330000",
+        "low_price": "0",
+        "transition_rate": "135.714285714285714285714285714285700"
+    },
+    {
+        "symbol": "ATM/BTC",
+        "trade_amount": "0",
+        "h24_trade_amount": "0",
+        "previous_closing_price": "0",
+        "last_price": "0",
+        "open_price": "0",
+        "high_price": "0",
+        "low_price": "0",
+        "transition_rate": "0"
+    },
+    {
+        "symbol": "ETH/BTC",
+        "trade_amount": "403.41200000000000000000",
+        "h24_trade_amount": "0",
+        "previous_closing_price": "1.000000000000",
+        "last_price": "1.000000000000",
+        "open_price": "0",
+        "high_price": "0",
+        "low_price": "0",
+        "transition_rate": "0"
+    },
+    {
+        "symbol": "KVN/BTC",
+        "trade_amount": "11.0000",
+        "h24_trade_amount": "0",
+        "previous_closing_price": "2.000000000000",
+        "last_price": "2.000000000000",
+        "open_price": "0",
+        "high_price": "0",
+        "low_price": "0",
+        "transition_rate": "0"
+    },
+    ...
+]</code></pre>
 
 ***
 
@@ -185,7 +217,6 @@
 
 **QUERY PARAMS**
 * (  Element  |  Type  |  Description  |  M/O  |  Ex  )
-  * symbol  |  String  |  symbol  |  M  |  EXC/BTC
 
 **Request URL Example**
 <pre><code>https://api.nexybit.com/api/spot/v1/symbols</code></pre>
@@ -208,40 +239,75 @@
   * content.spotCodeBatchD.market.symbol.decimal_point  |  String  | 
 
 <pre><code>{
-        "spotCodeBatchD": {
-            "BTC": {
-                "ETH/BTC": {
-                    "symbol": "ETH/BTC",
-                    "reference_currency": "BTC",
-                    "trade_currency": "ETH",
-                    "ticker_unit": "0.00000001000000000000",
-                    "quantity_unit": "0.00010000000000000000",
-                    "minimum_trade_amount": "0.00010000000000000000",
-                    "decimal_point": "8"
-                },
-                "EXC/BTC": {
-                    "symbol": "EXC/BTC",
-                    "reference_currency": "BTC",
-                    "trade_currency": "EXC",
-                    "ticker_unit": "0.00000001000000000000",
-                    "quantity_unit": "0.00010000000000000000",
-                    "minimum_trade_amount": "0.00000000000000000000",
-                    "decimal_point": "8"
-                },
-                ...
+    "spotCodeBatchD": {
+        "BTC": {
+            "ETH/BTC": {
+                "symbol": "ETH/BTC",
+                "reference_currency": "BTC",
+                "trade_currency": "ETH",
+                "ticker_unit": "0.00000001000000000000",
+                "quantity_unit": "0.00100000000000000000",
+                "minimum_trade_amount": "0.00500000000000000000",
+                "decimal_point": "8"
             },
-            "ETH": {
-                "EXC/ETH": {
-                    "symbol": "EXC/ETH",
-                    "reference_currency": "ETH",
-                    "trade_currency": "EXC",
-                    "ticker_unit": "0.00000001000000000000",
-                    "quantity_unit": "0.00010000000000000000",
-                    "minimum_trade_amount": "0.00000000000000000000",
-                    "decimal_point": "8"
-                },
-                ...
-            }
+            "KVN/BTC": {
+                "symbol": "KVN/BTC",
+                "reference_currency": "BTC",
+                "trade_currency": "KVN",
+                "ticker_unit": "0.00010000000000000000",
+                "quantity_unit": "0.00010000000000000000",
+                "minimum_trade_amount": "0.00010000000000000000",
+                "decimal_point": "8"
+            },
+            "EXC/BTC": {
+                "symbol": "EXC/BTC",
+                "reference_currency": "BTC",
+                "trade_currency": "EXC",
+                "ticker_unit": "0.00000001000000000000",
+                "quantity_unit": "0.00100000000000000000",
+                "minimum_trade_amount": "0.00500000000000000000",
+                "decimal_point": "8"
+            },
+            "NXY/BTC": {
+                "symbol": "NXY/BTC",
+                "reference_currency": "BTC",
+                "trade_currency": "NXY",
+                "ticker_unit": "0.00000001000000000000",
+                "quantity_unit": "0.00100000000000000000",
+                "minimum_trade_amount": "0.00100000000000000000",
+                "decimal_point": "8"
+            },
+            ...
+        },
+        "ETH": {
+            "KVN/ETH": {
+                "symbol": "KVN/ETH",
+                "reference_currency": "ETH",
+                "trade_currency": "KVN",
+                "ticker_unit": "0.00010000000000000000",
+                "quantity_unit": "0.00010000000000000000",
+                "minimum_trade_amount": "0.00010000000000000000",
+                "decimal_point": "3"
+            },
+            "ATM/ETH": {
+                "symbol": "ATM/ETH",
+                "reference_currency": "ETH",
+                "trade_currency": "ATM",
+                "ticker_unit": "0.00000001000000000000",
+                "quantity_unit": "0.00100000000000000000",
+                "minimum_trade_amount": "0.00000500000000000000",
+                "decimal_point": "8"
+            },
+            "EXC/ETH": {
+                "symbol": "EXC/ETH",
+                "reference_currency": "ETH",
+                "trade_currency": "EXC",
+                "ticker_unit": "0.00000001000000000000",
+                "quantity_unit": "0.00100000000000000000",
+                "minimum_trade_amount": "0.00500000000000000000",
+                "decimal_point": "8"
+            },
+            ...
         }
     }
 }</code></pre>

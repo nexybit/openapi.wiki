@@ -4,14 +4,14 @@
 
 ### _Contents_
 * Depth
-  * [Depth List](https://github.com/jindolis86/test/wiki/OpenAPI#depth-list)
+  * [Depth List](https://github.com/nexybit/openapi/wiki/OpenAPI#depth-list)
 * Quotes
-  * [Quotes List](https://github.com/jindolis86/test/wiki/OpenAPI#quotes-list)
+  * [Quotes List](https://github.com/nexybit/openapi/wiki/OpenAPI#quotes-list)
 * Symbol
-  * [Market List](https://github.com/jindolis86/test/wiki/OpenAPI#market-list)
-  * [Symbol List](https://github.com/jindolis86/test/wiki/OpenAPI#symbol-list)
+  * [Market List](https://github.com/nexybit/openapi/wiki/OpenAPI#market-list)
+  * [Symbol List](https://github.com/nexybit/openapi/wiki/OpenAPI#symbol-list)
 * Ticker
-  * [Ticker List](https://github.com/jindolis86/test/wiki/OpenAPI#ticker-list)
+  * [Ticker List](https://github.com/nexybit/openapi/wiki/OpenAPI#ticker-list)
 
 # API Endpoints
 

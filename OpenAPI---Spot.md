@@ -4,14 +4,14 @@
 
 ### _Contents_
 * Depth
-  * [Depth List](https://github.com/nexybit/openapi/wiki/OpenAPI---spot#depth-list)
+  * [Depth List](https://github.com/nexybit/openapi/wiki/OpenAPI---Spot#depth-list)
 * Quotes
-  * [Quotes List](https://github.com/nexybit/openapi/wiki/OpenAPI#quotes-list)
+  * [Quotes List](https://github.com/nexybit/openapi/wiki/OpenAPI---Spot#quotes-list)
 * Symbol
-  * [Market List](https://github.com/nexybit/openapi/wiki/OpenAPI#market-list)
-  * [Symbol List](https://github.com/nexybit/openapi/wiki/OpenAPI#symbol-list)
+  * [Market List](https://github.com/nexybit/openapi/wiki/OpenAPI---Spot#market-list)
+  * [Symbol List](https://github.com/nexybit/openapi/wiki/OpenAPI---Spot#symbol-list)
 * Ticker
-  * [Ticker List](https://github.com/nexybit/openapi/wiki/OpenAPI#ticker-list)
+  * [Ticker List](https://github.com/nexybit/openapi/wiki/OpenAPI---Spot#ticker-list)
 
 # API Endpoints
 

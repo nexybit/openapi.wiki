@@ -107,7 +107,7 @@ Element | Type | Description | M/O | Example
 symbol | String | symbol | O | EXC/BTC
 
 **Request URL Example**
-<pre><code>https://api.nexybit.com/api/spot/v1/markets?symbol=EXC/BTC</code></pre>
+<pre><code>https://api.nexybit.com/api/spot/v1/markets?symbol=ATM/ETH</code></pre>
 
 ### Response
 Element | Type | Description 

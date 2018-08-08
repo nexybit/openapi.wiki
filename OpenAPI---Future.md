@@ -8,8 +8,7 @@
 * Quotes
   * [Quotes List](https://github.com/nexybit/openapi/wiki/OpenAPI---Future#quotes-list)
 * Symbol
-  * [Market List](https://github.com/nexybit/openapi/wiki/OpenAPI---Future#market-list)
-  * [Symbol List](https://github.com/nexybit/openapi/wiki/OpenAPI---Future#symbol-list)
+  * [CodeBatch List](https://github.com/nexybit/openapi/wiki/OpenAPI---Future#codebatch-list)
 * Ticker
   * [Ticker List](https://github.com/nexybit/openapi/wiki/OpenAPI---Future#ticker-list)
 
@@ -96,124 +95,71 @@ Element | Type | Description
 
 ***
 
-## Market List
+## Codebatch List
 
 ### Request
 **URL**
-* GET https://api.nexybit.com/api/spot/v1/markets
+* GET https://api.nexybit.com/api/future/v1/codebatch
 
 **QUERY PARAMS**
 
 Element | Type | Description | M/O | Example 
 --------|------|-------------|-----|--------
-symbol | String | symbol | O | EXC/BTC
 
 **Request URL Example**
-<pre><code>https://api.nexybit.com/api/spot/v1/markets?symbol=EXC/BTC</code></pre>
+<pre><code>https://api.nexybit.com/api/future/v1/codebatch</code></pre>
 
 ### Response
 Element | Type | Description 
 --------|------|------------
 symbol | String | symbol
-trade_amount | String | trade_amount
-h24_trade_amount | String | h24_trade_amount
-previous_closing_price | String | previous_closing_price
+contract_type | String | contract_type
+contract_name | String | contract_name
+profit_currency | String | profit_currency
+leverage_rate | BigDecimal | leverage_rate
+contract_unit | BigDecimal | contract_unit
+minimum_price | BigDecimal | minimum_price
 last_price | String | last_price
-open_price | String | open_price
-high_price | String | high_price
-low_price | String | low_price
+previous_closing_price | String | previous_closing_price
 transition_rate | String | transition_rate
+open_price | String | open_price
+low_price | String | low_price
+high_price | String | high_price
+h24_trade_amount | String | h24_trade_amount
 
 <pre><code>[
     {
-        "symbol": "NXY/BTC",
-        "trade_amount": "0",
-        "h24_trade_amount": "0",
-        "previous_closing_price": "0",
-        "last_price": "0",
-        "open_price": "0",
-        "high_price": "0",
-        "low_price": "0",
-        "transition_rate": "0"
+        "symbol":"BTC",
+        "contract_type":"this_month",
+        "contract_name":"BTC180928",
+        "profit_currency":"BTC",
+        "leverage_rate":50,
+        "contract_unit":10,
+        "minimum_price":1,
+        "last_price":"8205",
+        "previous_closing_price":"8205",
+        "transition_rate":"0",
+        "open_price":"0",
+        "low_price":"0",
+        "high_price":"0",
+        "h24_trade_amount":"0"
     },
     {
-        "symbol": "EXC/BTC",
-        "trade_amount": "1881232.1980",
-        "h24_trade_amount": "0",
-        "previous_closing_price": "0.000000900000",
-        "last_price": "0.000000900000",
-        "open_price": "0",
-        "high_price": "0",
-        "low_price": "0",
-        "transition_rate": "0"
-    },
-    {
-        "symbol": "EXC/ETH",
-        "trade_amount": "25952366.547",
-        "h24_trade_amount": "0",
-        "previous_closing_price": "0.000000070000",
-        "last_price": "0.000000070000",
-        "open_price": "0",
-        "high_price": "0",
-        "low_price": "0",
-        "transition_rate": "0"
-    },
-    {
-        "symbol": "KVN/ETH",
-        "trade_amount": "4",
-        "h24_trade_amount": "0",
-        "previous_closing_price": "0.001000000000",
-        "last_price": "0.001000000000",
-        "open_price": "0",
-        "high_price": "0",
-        "low_price": "0",
-        "transition_rate": "0"
-    },
-    {
-        "symbol": "ATM/ETH",
-        "trade_amount": "286716.403",
-        "h24_trade_amount": "1000",
-        "previous_closing_price": "0.000000140000",
-        "last_price": "0.000000330000",
-        "open_price": "0.000000280000",
-        "high_price": "0.000000330000",
-        "low_price": "0",
-        "transition_rate": "135.714285714285714285714285714285700"
-    },
-    {
-        "symbol": "ATM/BTC",
-        "trade_amount": "0",
-        "h24_trade_amount": "0",
-        "previous_closing_price": "0",
-        "last_price": "0",
-        "open_price": "0",
-        "high_price": "0",
-        "low_price": "0",
-        "transition_rate": "0"
-    },
-    {
-        "symbol": "ETH/BTC",
-        "trade_amount": "403.41200000000000000000",
-        "h24_trade_amount": "0",
-        "previous_closing_price": "1.000000000000",
-        "last_price": "1.000000000000",
-        "open_price": "0",
-        "high_price": "0",
-        "low_price": "0",
-        "transition_rate": "0"
-    },
-    {
-        "symbol": "KVN/BTC",
-        "trade_amount": "11.0000",
-        "h24_trade_amount": "0",
-        "previous_closing_price": "2.000000000000",
-        "last_price": "2.000000000000",
-        "open_price": "0",
-        "high_price": "0",
-        "low_price": "0",
-        "transition_rate": "0"
-    },
-    ...
+        "symbol":"BTC",
+        "contract_type":"next_month",
+        "contract_name":"BTC181228",
+        "profit_currency":"BTC",
+        "leverage_rate":50,
+        "contract_unit":10,
+        "minimum_price":1,
+        "last_price":6300,
+        "previous_closing_price":"6300",
+        "transition_rate":"0",
+        "open_price":"0",
+        "low_price":"0",
+        "high_price":"0",
+        "h24_trade_amount":"0"
+    }
 ]</code></pre>
 
 ***

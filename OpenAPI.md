@@ -22,6 +22,7 @@
 * GET https://api.nexybit.com/api/spot/v1/depth
 
 **QUERY PARAMS**
+
 Element | Type | Description | M/O | Example
 --------|------|-------------|-----|--------
 symbol | String | symbol | M | EXC/BTC
@@ -65,6 +66,7 @@ bids | List<List<BigDecimal>> | bids
 * GET https://api.nexybit.com/api/spot/v1/quotes
 
 **QUERY PARAMS**
+
 Element | Type | Description | M/O | Example
 --------|------|-------------|-----|--------
 symbol | String | symbol | M | EXC/BTC
@@ -99,6 +101,7 @@ Element | Type | Description
 * GET https://api.nexybit.com/api/spot/v1/markets
 
 **QUERY PARAMS**
+
 Element | Type | Description | M/O | Example 
 --------|------|-------------|-----|--------
 symbol | String | symbol | O | EXC/BTC
@@ -220,6 +223,7 @@ transition_rate | String | transition_rate
 * GET https://api.nexybit.com/api/spot/v1/symbols
 
 **QUERY PARAMS**
+
 Element | Type | Description | M/O | Example
 --------|------|-------------|-----|--------
 
@@ -323,6 +327,7 @@ spotCodeBatchD.market.symbol.decimal_point | String |
 * GET https://api.nexybit.com/api/spot/v1/tickers
 
 **QUERY PARAMS**
+
 Element | Type | Description | M/O | Example
 --------|------|-------------|-----|--------
 symbol | String | symbol | M | EXC/BTC

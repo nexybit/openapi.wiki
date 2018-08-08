@@ -7,7 +7,7 @@
   * [Depth List](https://github.com/nexybit/openapi/wiki/OpenAPI---Future#depth-list)
 * Quotes
   * [Quotes List](https://github.com/nexybit/openapi/wiki/OpenAPI---Future#quotes-list)
-* Symbol
+* CodeBatch
   * [CodeBatch List](https://github.com/nexybit/openapi/wiki/OpenAPI---Future#codebatch-list)
 * Ticker
   * [Ticker List](https://github.com/nexybit/openapi/wiki/OpenAPI---Future#ticker-list)

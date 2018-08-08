@@ -64,29 +64,30 @@ contract_name | String | contract_name
 
 ### Request
 **URL**
-* GET https://api.nexybit.com/api/spot/v1/quotes
+* GET https://api.nexybit.com/api/future/v1/quotes
 
 **QUERY PARAMS**
 
 Element | Type | Description | M/O | Example
 --------|------|-------------|-----|--------
-symbol | String | symbol | M | EXC/BTC
+symbol | String | symbol | M | BTC
 type | String | type | M | 1min, 15min, 30min, 1hour, 2hour, 4hour, 6hour, 12hour, 1day, 3day, 1week
+contract_type | String | M | this_month, next_month
 
 **Request URL Example**
-<pre><code>https://api.nexybit.com/api/spot/v1/quotes?symbol=EXC/BTC&type=4hour</code></pre>
+<pre><code>https://api.nexybit.com/api/future/v1/quotes?symbol=BTC&type=4hour&contract_type=this_month</code></pre>
 
 ### Response
 Element | Type | Description
 
 <pre><code>[
     [
-        1529280000000,
-        "0.001000000000",
-        "0.002000000000",
-        "0.001000000000",
-        "0.002000000000",
-        "100",
+        1526529600000,
+        8475,
+        8501,
+        8429,
+        8441,
+        5376,
         0
     ],
     ...

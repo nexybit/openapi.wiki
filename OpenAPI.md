@@ -22,18 +22,20 @@
 * GET https://api.nexybit.com/api/spot/v1/depth
 
 **QUERY PARAMS**
-* (  Element  |  Type  |  Description  |  M/O  |  Ex  )
-  * symbol  |  String  |  symbol  |  M  |  EXC/BTC
+Element | Type | Description | M/O | Example
+--------|------|-------------|-----|--------
+symbol | String | symbol | M | EXC/BTC
 
 **Request URL Example**
 <pre><code>https://api.nexybit.com/api/spot/v1/depth?symbol=EXC/BTC</code></pre>
 
 ### Response
-* (  Element  |  Type  |  Description  )
-  * symbol  |  String  |  symbol
-  * changeTime  |  Long  |  change time
-  * asks  |  List<List<BigDecimal>>  |  asks
-  * bids  |  List<List<BigDecimal>>  |  bids
+Element | Type | Description 
+--------|------|------------
+symbol | String | symbol
+changeTime | Long | change time
+asks | List<List<BigDecimal>> | asks
+bids | List<List<BigDecimal>> | bids
 
 <pre><code>{
     "symbol": "EXC/BTC",
@@ -63,15 +65,16 @@
 * GET https://api.nexybit.com/api/spot/v1/quotes
 
 **QUERY PARAMS**
-* (  Element  |  Type  |  Description  |  M/O  |  Ex  )
-  * symbol  |  String  |  symbol  |  M  |  EXC/BTC
-  * type  |  String  |  type  |  M  |  1min, 15min, 30min, 1hour, 2hour, 4hour, 6hour, 12hour, 1day, 3day, 1week
+Element | Type | Description | M/O | Example
+--------|------|-------------|-----|--------
+symbol | String | symbol | M | EXC/BTC
+type | String | type | M | 1min, 15min, 30min, 1hour, 2hour, 4hour, 6hour, 12hour, 1day, 3day, 1week
 
 **Request URL Example**
 <pre><code>https://api.nexybit.com/api/spot/v1/quotes?symbol=EXC/BTC&type=4hour</code></pre>
 
 ### Response
-* (  Element  |  Type  |  Description  )
+Element | Type | Description
 
 <pre><code>[
     [
@@ -96,23 +99,25 @@
 * GET https://api.nexybit.com/api/spot/v1/markets
 
 **QUERY PARAMS**
-* (  Element  |  Type  |  Description  |  M/O  |  Ex  )
-  * symbol  |  String  |  symbol  |  O  |  EXC/BTC
+Element | Type | Description | M/O | Example 
+--------|------|-------------|-----|--------
+symbol | String | symbol | O | EXC/BTC
 
 **Request URL Example**
 <pre><code>https://api.nexybit.com/api/spot/v1/markets?symbol=EXC/BTC</code></pre>
 
 ### Response
-* (  Element  |  Type  |  Description  )
-  * symbol  |  String  |  symbol
-  * trade_amount  |  String  |  trade_amount
-  * h24_trade_amount  |  String  |  h24_trade_amount
-  * previous_closing_price  |  String  |  previous_closing_price
-  * last_price |  String  |  last_price
-  * open_price  |  String  |  open_price
-  * high_price  |  String  |  high_price
-  * low_price  |  String  |  low_price
-  * transition_rate  |  String  |  transition_rate
+Element | Type | Description 
+--------|------|------------
+symbol | String | symbol
+trade_amount | String | trade_amount
+h24_trade_amount | String | h24_trade_amount
+previous_closing_price | String | previous_closing_price
+last_price | String | last_price
+open_price | String | open_price
+high_price | String | high_price
+low_price | String | low_price
+transition_rate | String | transition_rate
 
 <pre><code>[
     {
@@ -215,23 +220,25 @@
 * GET https://api.nexybit.com/api/spot/v1/symbols
 
 **QUERY PARAMS**
-* (  Element  |  Type  |  Description  |  M/O  |  Ex  )
+Element | Type | Description | M/O | Example
+--------|------|-------------|-----|--------
 
 **Request URL Example**
 <pre><code>https://api.nexybit.com/api/spot/v1/symbols</code></pre>
 
 ### Response
-* (  Element  |  Type  |  Description  )
-  * spotCodeBatchD  |  Object  |  
-  * spotCodeBatchD.market  |  List of Objects  | 
-  * spotCodeBatchD.market.symbol  |  List of Objects  | 
-  * spotCodeBatchD.market.symbol.symbol  |  String  | 
-  * spotCodeBatchD.market.symbol.reference_currency  |  String  | 
-  * spotCodeBatchD.market.symbol.trade_currency  |  String  | 
-  * spotCodeBatchD.market.symbol.ticker_unit  |  String  | 
-  * spotCodeBatchD.market.symbol.quantity_unit  |  String  | 
-  * spotCodeBatchD.market.symbol.minimum_trade_amount  |  String  | 
-  * spotCodeBatchD.market.symbol.decimal_point  |  String  | 
+Element | Type | Description 
+--------|------|------------
+spotCodeBatchD | Object |  
+spotCodeBatchD.market | List of Objects | 
+spotCodeBatchD.market.symbol | List of Objects | 
+spotCodeBatchD.market.symbol.symbol | String | 
+spotCodeBatchD.market.symbol.reference_currency | String | 
+spotCodeBatchD.market.symbol.trade_currency | String | 
+spotCodeBatchD.market.symbol.ticker_unit | String | 
+spotCodeBatchD.market.symbol.quantity_unit | String | 
+spotCodeBatchD.market.symbol.minimum_trade_amount | String | 
+spotCodeBatchD.market.symbol.decimal_point | String | 
 
 <pre><code>{
     "spotCodeBatchD": {
@@ -316,9 +323,10 @@
 * GET https://api.nexybit.com/api/spot/v1/tickers
 
 **QUERY PARAMS**
-* (  Element  |  Type  |  Description  |  M/O  |  Ex  )
-  * symbol  |  String  |  symbol  |  M  |  EXC/BTC
-  * size  |  Integer  |  ticker size  |  O  |  Default=1
+Element | Type | Description | M/O | Example
+--------|------|-------------|-----|--------
+symbol | String | symbol | M | EXC/BTC
+size | Integer | ticker size | O | Default=1
 
 **Request URL Example**
 <pre><code>https://api.nexybit.com/api/spot/v1/tickers?symbol=EXC/BTC&size=20</code></pre>

@@ -333,6 +333,7 @@ spotCodeBatchD.market.symbol.decimal_point | String |
 Element | Type | Description | M/O | Example
 --------|------|-------------|-----|--------
 contract_name | String | contract_name | M | BTC180928
+size | long | size | O | ticker size | O | Default=1
 
 **Request URL Example**
 <pre><code>https://api.nexybit.com/api/future/v1/tickers?contract_name=BTC180928&size=20</code></pre>
@@ -340,23 +341,27 @@ contract_name | String | contract_name | M | BTC180928
 ### Response
 Element | Type | Description
 --------|------|------------
-symbol | String | symbol
-side | String | side
-price | String | price
+contract_type | String | contract_type
+contract_name | String | contract_name
 quantity | String | quantity
 date | String | date
 date_ms | String | date_ms
+price | String | price
 tid | String | tid
+position_type | String | position_type
+symbol | String | symbol
 
 <pre><code>[
     {
-        "symbol": "EXC/BTC",
-        "side": "buy",
-        "price": "0.00000046000000000000",
-        "quantity": "100000.00000000000000000000",
-        "date": 1532324449,
-        "date_ms": 1532324449000,
-        "tid": "999999999"
+        "quantity": "1",
+        "date": "1533630010",
+        "price": "8205",
+        "tid": "999999999",
+        "symbol": "BTC",
+        "contract_type": "this_month",
+        "contract_name": "BTC180928",
+        "date_ms": "1533630010940",
+        "position_type": "sell"
     },
     ...
 ]</code></pre>

@@ -19,16 +19,16 @@
 
 ### Request
 **URL**
-* GET https://api.nexybit.com/api/spot/v1/depth
+* GET https://api.nexybit.com/api/future/v1/depth
 
 **QUERY PARAMS**
 
 Element | Type | Description | M/O | Example
 --------|------|-------------|-----|--------
-symbol | String | symbol | M | EXC/BTC
+contract_name | String | contract_name | M | BTC180928
 
 **Request URL Example**
-<pre><code>https://api.nexybit.com/api/spot/v1/depth?symbol=EXC/BTC</code></pre>
+<pre><code>https://api.nexybit.com/api/future/v1/depth?contract_name=BTC180928</code></pre>
 
 ### Response
 Element | Type | Description 
@@ -37,24 +37,26 @@ symbol | String | symbol
 changeTime | Long | change time
 asks | List<List<BigDecimal>> | asks
 bids | List<List<BigDecimal>> | bids
+contract_type | String | contract_type
+contract_name | String | contract_name
 
 <pre><code>{
-    "symbol": "EXC/BTC",
-    "changeTime": 0,
     "asks": [
         [
-            "0.00000085",
-            "100000.000"
+            8300,
+            1356
         ],
         ...
     ],
     "bids": [
         [
-            "0.00000046",
-            "100000.000"
+            8205,
+            1726
         ],
         ...
-    ]
+    ],
+    "contract_type": "this_month",
+    "contract_name": "BTC180928"
 }</code></pre>
 
 ***

@@ -98,7 +98,7 @@ Element | Type | Description
 
 ### Request
 **URL**
-* GET https://api.nexybit.com/api/spot/v1/markets
+* GET https://api.nexybit.com/api/spot/v1/symbol/markets
 
 **QUERY PARAMS**
 
@@ -107,7 +107,7 @@ Element | Type | Description | M/O | Example
 symbol | String | symbol | O | EXC/BTC
 
 **Request URL Example**
-<pre><code>https://api.nexybit.com/api/spot/v1/markets?symbol=ATM/ETH</code></pre>
+<pre><code>https://api.nexybit.com/api/spot/v1/symbol/markets?symbol=ATM/ETH</code></pre>
 
 ### Response
 Element | Type | Description 

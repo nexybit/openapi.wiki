@@ -326,17 +326,16 @@ spotCodeBatchD.market.symbol.decimal_point | String |
 
 ### Request
 **URL**
-* GET https://api.nexybit.com/api/spot/v1/tickers
+* GET https://api.nexybit.com/api/future/v1/tickers
 
 **QUERY PARAMS**
 
 Element | Type | Description | M/O | Example
 --------|------|-------------|-----|--------
-symbol | String | symbol | M | EXC/BTC
-size | Integer | ticker size | O | Default=1
+contract_name | String | contract_name | M | BTC180928
 
 **Request URL Example**
-<pre><code>https://api.nexybit.com/api/spot/v1/tickers?symbol=EXC/BTC&size=20</code></pre>
+<pre><code>https://api.nexybit.com/api/future/v1/tickers?contract_name=BTC180928&size=20</code></pre>
 
 ### Response
 Element | Type | Description

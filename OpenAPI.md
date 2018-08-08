@@ -324,14 +324,15 @@
 <pre><code>https://api.nexybit.com/api/spot/v1/tickers?symbol=EXC/BTC&size=20</code></pre>
 
 ### Response
-* (  Element  |  Type  |  Description  )
-  * symbol  |  String  |  symbol
-  * side  |  String  |  side
-  * price  |  String  |  price
-  * quantity  |  String  |  quantity
-  * date  |  String  |  date
-  * date_ms  |  String  |  date_ms
-  * tid  |  String  |  tid
+Element | Type | Description
+--------|------|------------
+symbol | String | symbol
+side | String | side
+price | String | price
+quantity | String | quantity
+date | String | date
+date_ms | String | date_ms
+tid | String | tid
 
 <pre><code>[
     {

@@ -4,7 +4,7 @@
 
 ### _Contents_
 * Depth
-  * [Depth List](https://github.com/nexybit/openapi/wiki/OpenAPI#depth-list)
+  * [Depth List](https://github.com/nexybit/openapi/wiki/OpenAPI---spot#depth-list)
 * Quotes
   * [Quotes List](https://github.com/nexybit/openapi/wiki/OpenAPI#quotes-list)
 * Symbol

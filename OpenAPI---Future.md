@@ -2,7 +2,7 @@
 
 # Getting Started
 
-### _Contents_
+### Quotation API
 * Depth
   * [Depth List](https://github.com/nexybit/openapi/wiki/OpenAPI---Future#depth-list)
 * Quotes

@@ -19,7 +19,7 @@
 
 ### Request
 **URL**
-* GET https://api.nexybit.com/api/spot/v1/depth
+* GET https://api.nexybit.com/api/spot/v1/depths
 
 **QUERY PARAMS**
 
@@ -28,7 +28,7 @@ Element | Type | Description | M/O | Example
 symbol | String | symbol | M | EXC/BTC
 
 **Request URL Example**
-<pre><code>https://api.nexybit.com/api/spot/v1/depth?symbol=EXC/BTC</code></pre>
+<pre><code>https://api.nexybit.com/api/spot/v1/depths?symbol=EXC/BTC</code></pre>
 
 ### Response
 Element | Type | Description 

@@ -18,7 +18,7 @@
 
 ### Request
 **URL**
-* GET https://api.nexybit.com/api/future/v1/depth
+* GET https://api.nexybit.com/api/future/v1/depths
 
 **QUERY PARAMS**
 
@@ -27,7 +27,7 @@ Element | Type | Description | M/O | Example
 contract_name | String | contract_name | M | BTC180928
 
 **Request URL Example**
-<pre><code>https://api.nexybit.com/api/future/v1/depth?contract_name=BTC180928</code></pre>
+<pre><code>https://api.nexybit.com/api/future/v1/depths?contract_name=BTC180928</code></pre>
 
 ### Response
 Element | Type | Description 

@@ -80,12 +80,12 @@ contract_type | String | M | this_month, next_month
 ### Response
 Element | Type | Description
 --------|------|------------
--| - | timestamp
--| - | open_price
--| - | close_price
--| - | high_price
--| - | low_price
--| - | volume
+-| Long | timestamp
+-| String | open_price
+-| String | high_pricec
+-| String | low_price
+-| String | lose_price
+-| String | volume
 
 <pre><code>[
     [

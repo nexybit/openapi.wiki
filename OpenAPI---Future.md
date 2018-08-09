@@ -81,11 +81,11 @@ contract_type | String | M | this_month, next_month
 Element | Type | Description
 --------|------|------------
 -| Long | timestamp
--| String | open_price
--| String | high_pricec
--| String | low_price
--| String | lose_price
--| String | volume
+-| Integer | open_price
+-| Integer | high_pricec
+-| Integer | low_price
+-| Integer | lose_price
+-| Integer | volume
 
 <pre><code>[
     [

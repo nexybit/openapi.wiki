@@ -77,6 +77,7 @@ type | String | type | M | 1min, 15min, 30min, 1hour, 2hour, 4hour, 6hour, 12hou
 
 ### Response
 Element | Type | Description
+--------|------|------------
  | Long | timestamp
  | String | open_price
  | String | close_price

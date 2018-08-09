@@ -80,10 +80,10 @@ Element | Type | Description
 --------|------|------------
 -| Long | timestamp
 -| String | open_price
--| String | close_price
--| String | high_price
+-| String | high_pricec
 -| String | low_price
--| Integer | volume
+-| String | lose_price
+-| String | volume
 <pre><code>[
     [
         1529280000000,

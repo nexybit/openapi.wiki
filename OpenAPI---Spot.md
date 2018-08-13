@@ -80,7 +80,7 @@ Element | Type | Description
 --------|------|------------
 -| Long | timestamp
 -| String | open_price
--| String | high_pricec
+-| String | high_price
 -| String | low_price
 -| String | lose_price
 -| String | volume

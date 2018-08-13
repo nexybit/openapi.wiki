@@ -82,7 +82,7 @@ Element | Type | Description
 --------|------|------------
 -| Long | timestamp
 -| Integer | open_price
--| Integer | high_pricec
+-| Integer | high_price
 -| Integer | low_price
 -| Integer | lose_price
 -| Integer | volume

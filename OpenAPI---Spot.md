@@ -225,6 +225,155 @@ updated_at | Long | updated_at
 
 ***
 
+## OrderHistory List
+
+### Request
+**URL**
+* GET https://api.nexybit.com/api/spot/v1/order/histories
+
+**HEADER**
+* authorization 
+
+**QUERY PARAMS**
+
+Element | Type | Description | M/O | Example
+--------|------|-------------|-----|--------
+page | int | page number | O | Default = 0
+size | int | page size | O | Default = 40
+
+**Request URL Example**
+<pre><code>https://api.nexybit.com/api/spot/v1/order/histories</code></pre>
+
+### Response
+Element | Type | Description 
+--------|------|------------
+id | String | id
+message_type | String | message_type
+order_id | String | order_id
+symbol | String | symbol
+order_side | String | order_side
+order_quantity | String | order_quantity
+order_cancel_quantity | String | order_cancel_quantity
+order_price | String | order_price
+order_type | String | order_type
+origin_order_id | String | origin_order_id
+order_status | String | order_status
+reference_currency | String | reference_currency
+trade_currency | String | trade_currency
+order_fee_rate | String | order_fee_rate
+order_unit_fee_amount | String | order_unit_fee_amount
+order_fee_amount | String | order_fee_amount
+order_amount | String | order_amount
+filled_price | String | filled_price
+filled_quantity | String | filled_quantity
+filled_amount | String | filled_amount
+filled_fee | String | filled_fee
+user_id | String | user_id
+account_type | String | account_type
+user_ip | String | user_ip
+order_exit | String | order_exit
+created_at | Long | created_at
+updated_at | Long | updated_at
+
+<pre><code>[
+    {
+        "id": "2605049",
+        "message_type": "0",
+        "order_id": "3028",
+        "symbol": "EXC/BTC",
+        "order_side": "1",
+        "order_quantity": "10000.00000000000000000000",
+        "order_cancel_quantity": "0.00000000000000000000",
+        "order_price": "0.00000110000000000000",
+        "order_type": "0",
+        "origin_order_id": "0",
+        "order_status": "1",
+        "reference_currency": "BTC",
+        "trade_currency": "EXC",
+        "order_fee_rate": "0.00000000000000000000",
+        "order_unit_fee_amount": "0.00000000000000000000",
+        "order_fee_amount": "0.00000000000000000000",
+        "order_amount": "0.01100000000000000000",
+        "filled_price": "0.00000000000000000000",
+        "filled_quantity": "0.00000000000000000000",
+        "filled_amount": "0.00000000000000000000",
+        "filled_fee": "0.00000000000000000000",
+        "user_id": "jindolis0824",
+        "account_type": "02",
+        "user_ip": "0:0:0:0:0:0:0:1",
+        "order_exit": "0",
+        "created_at": 1534963700000,
+        "updated_at": 1534931300000
+    },
+    ...
+]</code></pre>
+
+***
+
+## Create Order
+
+### Request
+**URL**
+* POST https://api.nexybit.com/api/spot/v1/order
+
+**HEADER**
+* authorization 
+
+**BODY PARAMS**
+
+Element | Type | Description | M/O | Example
+--------|------|-------------|-----|--------
+order_price | String | order_price| M | 
+order_quantity | String | order_quantity| M | 
+order_side | String | order_side| M | 1:BID, 2:ASK
+order_type | String | order_type| M | 0:LIMIT, 1:MARKET
+symbol | String | symbol| M | EXC/BTC
+
+**Request URL Example**
+<pre><code>https://api.nexybit.com/api/spot/v1/order</code></pre>
+
+### Response
+Element | Type | Description 
+--------|------|------------
+order_id | String | order_id
+
+<pre><code>{
+    "order_id": "1"
+}</code></pre>
+
+***
+
+## Cancel Order
+
+### Request
+**URL**
+* DELETE https://api.nexybit.com/api/spot/v1/order
+
+**HEADER**
+* authorization 
+
+**BODY PARAMS**
+
+Element | Type | Description | M/O | Example
+--------|------|-------------|-----|--------
+origin_order_id | String | origin_order_id| M | 
+order_side | String | order_side| M | 1:BID, 2:ASK
+symbol | String | symbol| M | EXC/BTC
+
+**Request URL Example**
+<pre><code>https://api.nexybit.com/api/spot/v1/order</code></pre>
+
+### Response
+Element | Type | Description 
+--------|------|------------
+order_id | String | order_id
+
+<pre><code>{
+    "order_id": "1"
+}</code></pre>
+
+***
+
 ## Depth List
 
 ### Request

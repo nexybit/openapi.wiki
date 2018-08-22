@@ -4,7 +4,7 @@
 
 ### API-KEY API
 * API KEY
-  * Api Key List
+  * [Api Key List](https://github.com/nexybit/openapi/wiki/OpenAPI-API-KEY#api-key-list)
   * Api Key Create
   * Api Key Update
   * Api Key Delete

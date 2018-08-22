@@ -1,5 +1,3 @@
-Generate authentication token
-
 ## Parameter not exists
 
 <pre><code>import com.auth0.jwt.JWT;

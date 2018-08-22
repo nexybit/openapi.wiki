@@ -2,6 +2,15 @@
 
 # Getting Started
 
+### Exchange API
+* Account
+  * [Account List](https://github.com/nexybit/openapi/wiki/OpenAPI---Spot#account-list)
+* Order
+  * [OpenOrder List](https://github.com/nexybit/openapi/wiki/OpenAPI---Spot#openorder-list)
+  * [OrderHistory List](https://github.com/nexybit/openapi/wiki/OpenAPI---Spot#orderhistory-list)
+  * [Create Order](https://github.com/nexybit/openapi/wiki/OpenAPI---Spot#create-order)
+  * [Cancel Order](https://github.com/nexybit/openapi/wiki/OpenAPI---Spot#cancel-order)
+
 ### Quotation API
 * Depth
   * [Depth List](https://github.com/nexybit/openapi/wiki/OpenAPI---Spot#depth-list)
@@ -14,6 +23,207 @@
   * [Ticker List](https://github.com/nexybit/openapi/wiki/OpenAPI---Spot#ticker-list)
 
 # API Endpoints
+
+## Account List
+
+### Request
+**URL**
+* GET https://api.nexybit.com/api/spot/v1/accounts
+
+**HEADER**
+* authorization 
+
+**QUERY PARAMS**
+
+Element | Type | Description | M/O | Example
+--------|------|-------------|-----|--------
+- | - | - | - | - 
+
+**Request URL Example**
+<pre><code>https://api.nexybit.com/api/spot/v1/accounts</code></pre>
+
+### Response
+Element | Type | Description 
+--------|------|------------
+account_id | String | account_id
+user_id | String | user_id
+account_type | String | account_type
+currency | String | currency
+amount | String | amount
+hold_amount | String | hold_amount
+btc_exchange_amount | String | btc_exchange_amount
+btc_exchange_amount_usd | String | account_id
+available_amount | String | account_id
+average_price | String | account_id
+btc_value_amount | String | account_id
+last_price | String | account_id
+profit | String | account_id
+profit_rate | String | account_id
+created_at | Long | created_at
+updated_at | Long | updated_at
+
+<pre><code>{
+    "BTC": {
+        "account_id": "913",
+        "user_id": "user",
+        "account_type": "02",
+        "currency": "BTC",
+        "amount": "100.00000000000000000000",
+        "hold_amount": "0.00000000000000000000",
+        "btc_exchange_amount": "0.00000000000000000000",
+        "btc_exchange_amount_usd": "0.0000000000000000000000",
+        "available_amount": "100.00000000000000000000",
+        "average_price": "0",
+        "btc_value_amount": "0",
+        "last_price": "0",
+        "profit": "0",
+        "profit_rate": "0",
+        "created_at": 1534485550000,
+        "updated_at": 1534922391000
+    },
+    "EXC": {
+        "account_id": "916",
+        "user_id": "jindolis0824",
+        "account_type": "02",
+        "currency": "EXC",
+        "amount": "0.00000000000000000000",
+        "hold_amount": "0.00000000000000000000",
+        "btc_exchange_amount": "0.00000000000000000000",
+        "btc_exchange_amount_usd": "0.0000000000000000000000",
+        "available_amount": "0.00000000000000000000",
+        "average_price": "0",
+        "btc_value_amount": "0",
+        "last_price": "0",
+        "profit": "0",
+        "profit_rate": "0",
+        "created_at": 1534485558000,
+        "updated_at": 1534485558000
+    },
+    "ETH": {
+        "account_id": "914",
+        "user_id": "user",
+        "account_type": "02",
+        "currency": "ETH",
+        "amount": "0.00000000000000000000",
+        "hold_amount": "0.00000000000000000000",
+        "btc_exchange_amount": "0.00000000000000000000",
+        "btc_exchange_amount_usd": "0.0000000000000000000000",
+        "available_amount": "0.00000000000000000000",
+        "average_price": "0",
+        "btc_value_amount": "0",
+        "last_price": "0",
+        "profit": "0",
+        "profit_rate": "0",
+        "created_at": 1534485553000,
+        "updated_at": 1534485553000
+    },
+    "ATM": {
+        "account_id": "915",
+        "user_id": "user",
+        "account_type": "02",
+        "currency": "ATM",
+        "amount": "0.00000000000000000000",
+        "hold_amount": "0.00000000000000000000",
+        "btc_exchange_amount": "0.00000000000000000000",
+        "btc_exchange_amount_usd": "0.0000000000000000000000",
+        "available_amount": "0.00000000000000000000",
+        "average_price": "0",
+        "btc_value_amount": "0",
+        "last_price": "0",
+        "profit": "0",
+        "profit_rate": "0",
+        "created_at": 1534485556000,
+        "updated_at": 1534485556000
+    },
+    ...
+}</code></pre>
+
+***
+
+## OpenOrder List
+
+### Request
+**URL**
+* GET https://api.nexybit.com/api/spot/v1/order/openorders
+
+**HEADER**
+* authorization 
+
+**QUERY PARAMS**
+
+Element | Type | Description | M/O | Example
+--------|------|-------------|-----|--------
+page | int | page number | O | Default = 0
+size | int | page size | O | Default = 40
+
+**Request URL Example**
+<pre><code>https://api.nexybit.com/api/spot/v1/order/openorders</code></pre>
+
+### Response
+Element | Type | Description 
+--------|------|------------
+id | String | id
+message_type | String | message_type
+order_id | String | order_id
+symbol | String | symbol
+order_side | String | order_side
+order_quantity | String | order_quantity
+order_cancel_quantity | String | order_cancel_quantity
+order_price | String | order_price
+order_type | String | order_type
+origin_order_id | String | origin_order_id
+order_status | String | order_status
+reference_currency | String | reference_currency
+trade_currency | String | trade_currency
+order_fee_rate | String | order_fee_rate
+order_unit_fee_amount | String | order_unit_fee_amount
+order_fee_amount | String | order_fee_amount
+order_amount | String | order_amount
+filled_price | String | filled_price
+filled_quantity | String | filled_quantity
+filled_amount | String | filled_amount
+filled_fee | String | filled_fee
+user_id | String | user_id
+account_type | String | account_type
+user_ip | String | user_ip
+order_exit | String | order_exit
+created_at | Long | created_at
+updated_at | Long | updated_at
+
+<pre><code>[
+    {
+        "id": "2605049",
+        "message_type": "0",
+        "order_id": "3028",
+        "symbol": "EXC/BTC",
+        "order_side": "1",
+        "order_quantity": "10000.00000000000000000000",
+        "order_cancel_quantity": "0.00000000000000000000",
+        "order_price": "0.00000110000000000000",
+        "order_type": "0",
+        "origin_order_id": "0",
+        "order_status": "1",
+        "reference_currency": "BTC",
+        "trade_currency": "EXC",
+        "order_fee_rate": "0.00000000000000000000",
+        "order_unit_fee_amount": "0.00000000000000000000",
+        "order_fee_amount": "0.00000000000000000000",
+        "order_amount": "0.01100000000000000000",
+        "filled_price": "0.00000000000000000000",
+        "filled_quantity": "0.00000000000000000000",
+        "filled_amount": "0.00000000000000000000",
+        "filled_fee": "0.00000000000000000000",
+        "user_id": "jindolis0824",
+        "account_type": "02",
+        "user_ip": "0:0:0:0:0:0:0:1",
+        "order_exit": "0",
+        "created_at": 1534963700000,
+        "updated_at": 1534931300000
+    },
+    ...
+]</code></pre>
+
+***
 
 ## Depth List
 

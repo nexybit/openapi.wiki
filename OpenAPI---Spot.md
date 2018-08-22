@@ -24,6 +24,10 @@
 
 # API Endpoints
 
+*** 
+
+# Exchange API
+
 ## Account List
 
 ### Request
@@ -373,6 +377,8 @@ order_id | String | order_id
 }</code></pre>
 
 ***
+
+# Quotation API
 
 ## Depth List
 

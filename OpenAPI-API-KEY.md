@@ -24,340 +24,134 @@ Element | Type | Description | M/O | Example
 -|-|-|-|-
 
 **Request URL Example**
-<pre><code>https://api.nexybit.com/api/spot/v1/depths?symbol=EXC/BTC</code></pre>
+<pre><code>https://backend.nexybit.com/api/v1/apiKey</code></pre>
 
 ### Response
 Element | Type | Description 
 --------|------|------------
-symbol | String | symbol
-changeTime | Long | change time
-asks | List<List<BigDecimal>> | asks
-bids | List<List<BigDecimal>> | bids
+content | Object | 
+content.seq | Long | seq
+content.access_key | String | access_key
+content.enabled | boolean | enabled
 
 <pre><code>{
-    "symbol": "EXC/BTC",
-    "changeTime": 0,
-    "asks": [
-        [
-            "0.00000085",
-            "100000.000"
-        ],
-        ...
-    ],
-    "bids": [
-        [
-            "0.00000046",
-            "100000.000"
-        ],
+    "status": 200,
+    "message": "ok",
+    "timestamp": 1534927202696,
+    "content": [
+        {
+            "seq": 9,
+            "access_key": "9AA53984E2B01C100AE01BD83D41AD4C0006250F384CE3F0",
+            "enabled": true
+        },
         ...
     ]
 }</code></pre>
 
 ***
 
-## Quotes List
+## Api Key Create
 
 ### Request
 **URL**
-* GET https://api.nexybit.com/api/spot/v1/quotes
+* POST https://backend.nexybit.com/api/v1/apiKey
 
-**QUERY PARAMS**
+**BODY PARAMS**
 
 Element | Type | Description | M/O | Example
 --------|------|-------------|-----|--------
-symbol | String | symbol | M | EXC/BTC
-type | String | type | M | 1min, 15min, 30min, 1hour, 2hour, 4hour, 6hour, 12hour, 1day, 3day, 1week
+password | String | password | M | 
+code | String | otp code | M | 
 
 **Request URL Example**
-<pre><code>https://api.nexybit.com/api/spot/v1/quotes?symbol=EXC/BTC&type=4hour</code></pre>
-
-### Response
-Element | Type | Description
---------|------|------------
--| Long | timestamp
--| String | open_price
--| String | high_price
--| String | low_price
--| String | lose_price
--| String | volume
-<pre><code>[
-    [
-        1529280000000,
-        "0.001000000000",
-        "0.002000000000",
-        "0.001000000000",
-        "0.002000000000",
-        "100",
-        0
-    ],
-    ...
-]
-</code></pre>
-
-***
-
-## Market List
-
-### Request
-**URL**
-* GET https://api.nexybit.com/api/spot/v1/symbols/markets
-
-**QUERY PARAMS**
-
-Element | Type | Description | M/O | Example 
---------|------|-------------|-----|--------
-symbol | String | symbol | O | EXC/BTC
-
-**Request URL Example**
-<pre><code>https://api.nexybit.com/api/spot/v1/symbols/markets?symbol=ATM/ETH</code></pre>
+<pre><code>https://backend.nexybit.com/api/v1/apiKey</code></pre>
 
 ### Response
 Element | Type | Description 
 --------|------|------------
-symbol | String | symbol
-trade_amount | String | trade_amount
-h24_trade_amount | String | h24_trade_amount
-previous_closing_price | String | previous_closing_price
-last_price | String | last_price
-open_price | String | open_price
-high_price | String | high_price
-low_price | String | low_price
-transition_rate | String | transition_rate
-
-<pre><code>[
-    {
-        "symbol": "NXY/BTC",
-        "trade_amount": "0",
-        "h24_trade_amount": "0",
-        "previous_closing_price": "0",
-        "last_price": "0",
-        "open_price": "0",
-        "high_price": "0",
-        "low_price": "0",
-        "transition_rate": "0"
-    },
-    {
-        "symbol": "EXC/BTC",
-        "trade_amount": "1881232.1980",
-        "h24_trade_amount": "0",
-        "previous_closing_price": "0.000000900000",
-        "last_price": "0.000000900000",
-        "open_price": "0",
-        "high_price": "0",
-        "low_price": "0",
-        "transition_rate": "0"
-    },
-    {
-        "symbol": "EXC/ETH",
-        "trade_amount": "25952366.547",
-        "h24_trade_amount": "0",
-        "previous_closing_price": "0.000000070000",
-        "last_price": "0.000000070000",
-        "open_price": "0",
-        "high_price": "0",
-        "low_price": "0",
-        "transition_rate": "0"
-    },
-    {
-        "symbol": "KVN/ETH",
-        "trade_amount": "4",
-        "h24_trade_amount": "0",
-        "previous_closing_price": "0.001000000000",
-        "last_price": "0.001000000000",
-        "open_price": "0",
-        "high_price": "0",
-        "low_price": "0",
-        "transition_rate": "0"
-    },
-    {
-        "symbol": "ATM/ETH",
-        "trade_amount": "286716.403",
-        "h24_trade_amount": "1000",
-        "previous_closing_price": "0.000000140000",
-        "last_price": "0.000000330000",
-        "open_price": "0.000000280000",
-        "high_price": "0.000000330000",
-        "low_price": "0",
-        "transition_rate": "135.714285714285714285714285714285700"
-    },
-    {
-        "symbol": "ATM/BTC",
-        "trade_amount": "0",
-        "h24_trade_amount": "0",
-        "previous_closing_price": "0",
-        "last_price": "0",
-        "open_price": "0",
-        "high_price": "0",
-        "low_price": "0",
-        "transition_rate": "0"
-    },
-    {
-        "symbol": "ETH/BTC",
-        "trade_amount": "403.41200000000000000000",
-        "h24_trade_amount": "0",
-        "previous_closing_price": "1.000000000000",
-        "last_price": "1.000000000000",
-        "open_price": "0",
-        "high_price": "0",
-        "low_price": "0",
-        "transition_rate": "0"
-    },
-    {
-        "symbol": "KVN/BTC",
-        "trade_amount": "11.0000",
-        "h24_trade_amount": "0",
-        "previous_closing_price": "2.000000000000",
-        "last_price": "2.000000000000",
-        "open_price": "0",
-        "high_price": "0",
-        "low_price": "0",
-        "transition_rate": "0"
-    },
-    ...
-]</code></pre>
-
-***
-
-## Symbol List
-
-### Request
-**URL**
-* GET https://api.nexybit.com/api/spot/v1/symbols
-
-**QUERY PARAMS**
-
-Element | Type | Description | M/O | Example
---------|------|-------------|-----|--------
-
-**Request URL Example**
-<pre><code>https://api.nexybit.com/api/spot/v1/symbols</code></pre>
-
-### Response
-Element | Type | Description 
---------|------|------------
-spotCodeBatchD | Object |  
-spotCodeBatchD.market | List of Objects | 
-spotCodeBatchD.market.symbol | List of Objects | 
-spotCodeBatchD.market.symbol.symbol | String | 
-spotCodeBatchD.market.symbol.reference_currency | String | 
-spotCodeBatchD.market.symbol.trade_currency | String | 
-spotCodeBatchD.market.symbol.ticker_unit | String | 
-spotCodeBatchD.market.symbol.quantity_unit | String | 
-spotCodeBatchD.market.symbol.minimum_trade_amount | String | 
-spotCodeBatchD.market.symbol.decimal_point | String | 
+content | Object | 
+content.access_key | String | access_key
+content.secret_key | String | secret_key
 
 <pre><code>{
-    "spotCodeBatchD": {
-        "BTC": {
-            "ETH/BTC": {
-                "symbol": "ETH/BTC",
-                "reference_currency": "BTC",
-                "trade_currency": "ETH",
-                "ticker_unit": "0.00000001000000000000",
-                "quantity_unit": "0.00100000000000000000",
-                "minimum_trade_amount": "0.00500000000000000000",
-                "decimal_point": "8"
-            },
-            "KVN/BTC": {
-                "symbol": "KVN/BTC",
-                "reference_currency": "BTC",
-                "trade_currency": "KVN",
-                "ticker_unit": "0.00010000000000000000",
-                "quantity_unit": "0.00010000000000000000",
-                "minimum_trade_amount": "0.00010000000000000000",
-                "decimal_point": "8"
-            },
-            "EXC/BTC": {
-                "symbol": "EXC/BTC",
-                "reference_currency": "BTC",
-                "trade_currency": "EXC",
-                "ticker_unit": "0.00000001000000000000",
-                "quantity_unit": "0.00100000000000000000",
-                "minimum_trade_amount": "0.00500000000000000000",
-                "decimal_point": "8"
-            },
-            "NXY/BTC": {
-                "symbol": "NXY/BTC",
-                "reference_currency": "BTC",
-                "trade_currency": "NXY",
-                "ticker_unit": "0.00000001000000000000",
-                "quantity_unit": "0.00100000000000000000",
-                "minimum_trade_amount": "0.00100000000000000000",
-                "decimal_point": "8"
-            },
-            ...
-        },
-        "ETH": {
-            "KVN/ETH": {
-                "symbol": "KVN/ETH",
-                "reference_currency": "ETH",
-                "trade_currency": "KVN",
-                "ticker_unit": "0.00010000000000000000",
-                "quantity_unit": "0.00010000000000000000",
-                "minimum_trade_amount": "0.00010000000000000000",
-                "decimal_point": "3"
-            },
-            "ATM/ETH": {
-                "symbol": "ATM/ETH",
-                "reference_currency": "ETH",
-                "trade_currency": "ATM",
-                "ticker_unit": "0.00000001000000000000",
-                "quantity_unit": "0.00100000000000000000",
-                "minimum_trade_amount": "0.00000500000000000000",
-                "decimal_point": "8"
-            },
-            "EXC/ETH": {
-                "symbol": "EXC/ETH",
-                "reference_currency": "ETH",
-                "trade_currency": "EXC",
-                "ticker_unit": "0.00000001000000000000",
-                "quantity_unit": "0.00100000000000000000",
-                "minimum_trade_amount": "0.00500000000000000000",
-                "decimal_point": "8"
-            },
-            ...
-        }
+    "status": 200,
+    "message": "ok",
+    "timestamp": 1534915215772,
+    "content": {
+        "access_key": "9AA53984E2B01C100AE01BD83D41AD4C0006250F384CE3F0",
+        "secret_key": "0424423D8B29989EFEACD1BDF878F4BF1B0885FF05461577"
     }
 }</code></pre>
 
 ***
 
-## Ticker List
+## Api Key Update
 
 ### Request
 **URL**
-* GET https://api.nexybit.com/api/spot/v1/tickers
+* POST https://backend.nexybit.com/api/v1/apiKey/{seq}
 
-**QUERY PARAMS**
+**PATH VARIABLE**
 
 Element | Type | Description | M/O | Example
 --------|------|-------------|-----|--------
-symbol | String | symbol | M | EXC/BTC
-size | Integer | ticker size | O | Default=1
+seq | Long | seq | M | 
+
+**BODY PARAMS**
+
+Element | Type | Description | M/O | Example
+--------|------|-------------|-----|--------
+password | String | password | M | 
+code | String | otp code | M | 
+enabled | boolean | enabled | O | true/false 
 
 **Request URL Example**
-<pre><code>https://api.nexybit.com/api/spot/v1/tickers?symbol=EXC/BTC&size=20</code></pre>
+<pre><code>https://backend.nexybit.com/api/v1/apiKey/1</code></pre>
 
 ### Response
-Element | Type | Description
+Element | Type | Description 
 --------|------|------------
-symbol | String | symbol
-side | String | side
-price | String | price
-quantity | String | quantity
-date | String | date
-date_ms | String | date_ms
-tid | String | tid
+content | Object | 
 
-<pre><code>[
-    {
-        "symbol": "EXC/BTC",
-        "side": "buy",
-        "price": "0.00000046000000000000",
-        "quantity": "100000.00000000000000000000",
-        "date": 1532324449,
-        "date_ms": 1532324449000,
-        "tid": "999999999"
-    },
-    ...
-]</code></pre>
+<pre><code>{
+    "status": 200,
+    "message": "ok",
+    "timestamp": 1534927912153,
+    "content": null
+}</code></pre>
+
+***
+
+## Api Key Delete
+
+### Request
+**URL**
+* DELETE https://backend.nexybit.com/api/v1/apiKey/{seq}
+
+**PATH VARIABLE**
+
+Element | Type | Description | M/O | Example
+--------|------|-------------|-----|--------
+seq | Long | seq | M | 
+
+**BODY PARAMS**
+
+Element | Type | Description | M/O | Example
+--------|------|-------------|-----|--------
+password | String | password | M | 
+code | String | otp code | M | 
+
+**Request URL Example**
+<pre><code>https://backend.nexybit.com/api/v1/apiKey/1</code></pre>
+
+### Response
+Element | Type | Description 
+--------|------|------------
+content | Object | 
+
+<pre><code>{
+    "status": 200,
+    "message": "ok",
+    "timestamp": 1534927912153,
+    "content": null
+}</code></pre>

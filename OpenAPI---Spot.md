@@ -41,7 +41,7 @@
 
 Element | Type | Description | M/O | Example
 --------|------|-------------|-----|--------
-- | - | - | - | - 
+-|-|-|-|- 
 
 **Request URL Example**
 <pre><code>https://api.nexybit.com/api/spot/v1/accounts</code></pre>

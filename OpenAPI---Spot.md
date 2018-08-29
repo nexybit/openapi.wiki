@@ -56,13 +56,13 @@ currency | String | currency
 amount | String | amount
 hold_amount | String | hold_amount
 btc_exchange_amount | String | btc_exchange_amount
-btc_exchange_amount_usd | String | account_id
-available_amount | String | account_id
-average_price | String | account_id
-btc_value_amount | String | account_id
-last_price | String | account_id
-profit | String | account_id
-profit_rate | String | account_id
+btc_exchange_amount_usd | String | btc_exchange_amount_usd
+available_amount | String | available_amount
+average_price | String | average_price
+btc_value_amount | String | btc_value_amount
+last_price | String | last_price
+profit | String | profit
+profit_rate | String | profit_rate
 created_at | Long | created_at
 updated_at | Long | updated_at
 

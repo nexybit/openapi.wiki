@@ -33,6 +33,7 @@ content | Object |
 content.seq | Long | seq
 content.access_key | String | access_key
 content.enabled | boolean | enabled
+content.endedAt | long | apikey endtime
 
 <pre><code>{
     "status": 200,
@@ -42,7 +43,8 @@ content.enabled | boolean | enabled
         {
             "seq": 9,
             "access_key": "9AA53984E2B01C100AE01BD83D41AD4C0006250F384CE3F0",
-            "enabled": true
+            "enabled": true,
+            "ended_at": 1551367688000
         },
         ...
     ]

@@ -17,6 +17,9 @@
 **URL**
 * GET https://backend.nexybit.com/api/v1/apiKey
 
+**HEADER**
+* authorization 
+
 **QUERY PARAMS**
 
 Element | Type | Description | M/O | Example
@@ -58,6 +61,9 @@ content.endedAt | long | apikey endtime
 **URL**
 * POST https://backend.nexybit.com/api/v1/apiKey
 
+**HEADER**
+* authorization 
+
 **BODY PARAMS**
 
 Element | Type | Description | M/O | Example
@@ -92,6 +98,9 @@ content.secret_key | String | secret_key
 ### Request
 **URL**
 * POST https://backend.nexybit.com/api/v1/apiKey/{seq}
+
+**HEADER**
+* authorization 
 
 **PATH VARIABLE**
 
@@ -129,6 +138,9 @@ content | Object |
 ### Request
 **URL**
 * DELETE https://backend.nexybit.com/api/v1/apiKey/{seq}
+
+**HEADER**
+* authorization 
 
 **PATH VARIABLE**
 

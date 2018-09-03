@@ -2,6 +2,17 @@
 
 # Getting Started
 
+### Exchange API
+* Account
+  * [Account Balance List](https://github.com/nexybit/openapi/wiki/OpenAPI---Future#account-balance-list)
+* Order
+  * [OpenPosition List](https://github.com/nexybit/openapi/wiki/OpenAPI---Future#openposition-list)
+  * [ClosePosition List](https://github.com/nexybit/openapi/wiki/OpenAPI---Future#closeposition-list)
+  * [OpenOrder List](https://github.com/nexybit/openapi/wiki/OpenAPI---Future#openorder-list)
+  * [FilledOrder List](https://github.com/nexybit/openapi/wiki/OpenAPI---Future#filledorder-list)
+  * [OrderHistory List](https://github.com/nexybit/openapi/wiki/OpenAPI---Future#orderhistory-list)
+  * [Order](https://github.com/nexybit/openapi/wiki/OpenAPI---Future#order)
+
 ### Quotation API
 * Depth
   * [Depth List](https://github.com/nexybit/openapi/wiki/OpenAPI---Future#depth-list)
@@ -13,6 +24,55 @@
   * [Ticker List](https://github.com/nexybit/openapi/wiki/OpenAPI---Future#ticker-list)
 
 # API Endpoints
+
+*** 
+
+# Exchange API
+
+## Account Balance List
+
+### Request
+**URL**
+* GET https://api.nexybit.com/api/future/v1/account/balances
+
+**HEADER**
+* authorization 
+
+**QUERY PARAMS**
+
+Element | Type | Description | M/O | Example
+--------|------|-------------|-----|--------
+currency | String | currency | M | BTC
+
+**Request URL Example**
+<pre><code>https://api.nexybit.com/api/future/v1/account/balances?currency=BTC</code></pre>
+
+### Response
+Element | Type | Description 
+--------|------|------------
+currency | String | currency
+account_balance | String | account_balance
+account_equity | String | account_equity
+order_margin | String | order_margin
+initial_margin | String | initial_margin
+unrealized_pnl | String | unrealized_pnl
+available_balance | String | available_balance
+withdrawable_balance | String | withdrawable_balance
+
+<pre><code>{
+    "currency": "BTC",
+    "account_balance": "9.999992849754",
+    "account_equity": "9.999992849754",
+    "order_margin": "0.000143719459",
+    "initial_margin": "0",
+    "unrealized_pnl": "0",
+    "available_balance": "9.999849130295",
+    "withdrawable_balance": "9.999849130295"
+}</code></pre>
+
+*** 
+
+# Quotation API
 
 ## Depth List
 

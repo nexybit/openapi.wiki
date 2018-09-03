@@ -72,6 +72,200 @@ withdrawable_balance | String | withdrawable_balance
 
 *** 
 
+## ClosePosition List
+
+### Request
+**URL**
+* GET https://api.nexybit.com/api/future/v1/order/closepositions
+
+**HEADER**
+* authorization 
+
+**QUERY PARAMS**
+
+Element | Type | Description | M/O | Example
+--------|------|-------------|-----|--------
+page | int | page | O | Default = 0
+
+**Request URL Example**
+<pre><code>https://api.nexybit.com/api/future/v1/order/closepositions?page=0</code></pre>
+
+### Response
+Element | Type | Description 
+--------|------|------------
+time | Long | time
+contract_name | String | contract_name
+close_order_number | String | close_order_number
+close_position_type | String | close_position_type
+close_quantity | String | close_quantity
+open_price | String | open_price
+close_price | String | close_price
+profit | String | profit
+leverage_rate | String | leverage_rate
+order_type | String | order_type
+
+<pre><code>[
+    {
+        "time": 1535578717000,
+        "contract_name": "BTC180928",
+        "close_order_number": "8698044",
+        "close_position_type": "4",
+        "close_quantity": "1",
+        "open_price": "6946.00000000000000000000",
+        "close_price": "6952.00000000000000000000",
+        "profit": "-0.00000124253000000000",
+        "leverage_rate": "10.00000000000000000000",
+        "order_type": "0"
+    },
+    ...
+]</code></pre>
+
+*** 
+
+## OpenOrder List
+
+### Request
+**URL**
+* GET https://api.nexybit.com/api/future/v1/order/openorders
+
+**HEADER**
+* authorization 
+
+**QUERY PARAMS**
+
+Element | Type | Description | M/O | Example
+--------|------|-------------|-----|--------
+page | int | page | O | Default = 0
+
+**Request URL Example**
+<pre><code>https://api.nexybit.com/api/future/v1/order/openorders?page=0</code></pre>
+
+### Response
+Element | Type | Description 
+--------|------|------------
+time | Long | time
+order_number | String | order_number
+contract_name | String | contract_name
+contract_type | String | contract_type
+position_type | String | position_type
+order_quantity | String | order_quantity
+order_price | String | order_price
+leverage_rate | String | leverage_rate
+filled_quantity | String | filled_quantity
+
+<pre><code>[
+    {
+        "time": 1535957526461,
+        "order_number": "9486359",
+        "contract_name": "BTC180928",
+        "contract_type": "this_month",
+        "position_type": "2",
+        "order_quantity": "1",
+        "order_price": "6958.000000000000",
+        "leverage_rate": "10",
+        "filled_quantity": "0"
+    },
+    ...
+]</code></pre>
+
+*** 
+
+## FilledOrder List
+
+### Request
+**URL**
+* GET https://api.nexybit.com/api/future/v1/order/filledorders
+
+**HEADER**
+* authorization 
+
+**QUERY PARAMS**
+
+Element | Type | Description | M/O | Example
+--------|------|-------------|-----|--------
+page | int | page | O | Default = 0
+
+**Request URL Example**
+<pre><code>https://api.nexybit.com/api/future/v1/order/filledorders?page=0</code></pre>
+
+### Response
+Element | Type | Description 
+--------|------|------------
+time | Long | time
+contract_name | String | contract_name
+order_number | String | order_number
+position_type | String | position_type
+order_type | String | order_type
+filled_quantity | String | filled_quantity
+order_price | String | order_price
+filled_price | String | filled_price
+leverage_rate | String | leverage_rate
+
+<pre><code>[
+    {
+        "time": 1535578717000,
+        "contract_name": "BTC180928",
+        "order_number": "8698044",
+        "position_type": "4",
+        "order_type": "0",
+        "filled_quantity": "1",
+        "order_price": "6952.00000000000000000000",
+        "filled_price": "6952.00000000000000000000",
+        "leverage_rate": "10.00000000000000000000"
+    },
+    ...
+]</code></pre>
+
+*** 
+
+## OrderHistory List
+
+### Request
+**URL**
+* GET https://api.nexybit.com/api/future/v1/order/orderhistories
+
+**HEADER**
+* authorization 
+
+**QUERY PARAMS**
+
+Element | Type | Description | M/O | Example
+--------|------|-------------|-----|--------
+page | int | page | O | Default = 0
+
+**Request URL Example**
+<pre><code>https://api.nexybit.com/api/future/v1/order/orderhistories?page=0</code></pre>
+
+### Response
+Element | Type | Description 
+--------|------|------------
+time | Long | time
+order_number | String | order_number
+contract_name | String | contract_name
+position_type | String | position_type
+order_status | String | order_status
+order_type | String | order_type
+order_quantity | String | order_quantity
+order_price | String | order_price
+order_margin | String | order_margin
+
+<pre><code>[
+    {
+        "order_number": "9486360",
+        "contract_name": "BTC181228",
+        "position_type": "1",
+        "order_status": "0",
+        "order_type": "0",
+        "order_quantity": "1",
+        "order_price": "6011.00000000000000000000",
+        "order_margin": "0.00016636167000000000",
+        "time": 1535925921000
+    },
+    ...
+]</code></pre>
+
+*** 
+
 # Quotation API
 
 ## Depth List

@@ -72,6 +72,56 @@ withdrawable_balance | String | withdrawable_balance
 
 *** 
 
+## OpenPosition List
+
+### Request
+**URL**
+* GET https://api.nexybit.com/api/future/v1/order/openpositions
+
+**HEADER**
+* authorization 
+
+**QUERY PARAMS**
+
+Element | Type | Description | M/O | Example
+--------|------|-------------|-----|--------
+page | int | page | O | Default = 0
+
+**Request URL Example**
+<pre><code>https://api.nexybit.com/api/future/v1/order/openpositions?page=0</code></pre>
+
+### Response
+Element | Type | Description 
+--------|------|------------
+quantity | String | quantity
+contract_name | String | contract_name
+position_type | String | position_type
+average_price | String | average_price
+available_quantity | String | available_quantity
+init_margin | String | init_margin
+unrealized_pnl | String | unrealized_pnl
+unrealized_ratio | String | unrealized_ratio
+leverage_rate | String | leverage_rate
+liquid_price | String | liquid_price
+
+<pre><code>[
+    {
+        "quantity": "1",
+        "contract_name": "BTC181228",
+        "position_type": "2",
+        "average_price": "7300.000000000000",
+        "available_quantity": "1",
+        "init_margin": "0.000136986301",
+        "unrealized_pnl": "0.000000000000",
+        "unrealized_ratio": "0.000000000000",
+        "leverage_rate": "10",
+        "liquid_price": "8021"
+    },
+    ...
+]</code></pre>
+
+*** 
+
 ## ClosePosition List
 
 ### Request

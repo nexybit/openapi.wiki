@@ -333,11 +333,12 @@ account_type | String | account_type | M |
 contract_name | String | contract_name | M | 
 contract_type | String | contract_type | M | 
 leverage_rate | String | leverage_rate | M | 
-order_price | String | order_price | M | 
-order_quantity | String | order_quantity | M | 
-order_type | String | order_type | M | 0:LIMIT, 1:MARKET
-position_type | String | position_type | M | 
-symbol | String | symbol | M | 1:OpenLong, 2:OpenShort, 3:CloseLong, 4:CloseShort, 6:CancelOpenLong, 7:CancelOpenShort, 8:CancelCloseLong, 9:CancelCloseShort
+order_price | int | order_price | M | 
+order_quantity | int | order_quantity | M | 
+order_type | int | order_type | M | 0:LIMIT, 1:MARKET
+position_type | int | position_type | M | 1:OpenLong, 2:OpenShort, 3:CloseLong, 4:CloseShort, 6:CancelOpenLong, 7:CancelOpenShort, 8:CancelCloseLong, 9:CancelCloseShort
+symbol | String | symbol | M | 
+origin_order_number | String | origin_order_number(cancel order_id) | O | 
 
 **Request URL Example**
 <pre><code>https://api.nexybit.com/api/future/v1/order/orderhistories?page=0</code></pre>
@@ -345,30 +346,11 @@ symbol | String | symbol | M | 1:OpenLong, 2:OpenShort, 3:CloseLong, 4:CloseShor
 ### Response
 Element | Type | Description 
 --------|------|------------
-time | Long | time
-order_number | String | order_number
-contract_name | String | contract_name
-position_type | String | position_type
-order_status | String | order_status
-order_type | String | order_type
-order_quantity | String | order_quantity
-order_price | String | order_price
-order_margin | String | order_margin
+response | String | response
 
-<pre><code>[
-    {
-        "order_number": "9486360",
-        "contract_name": "BTC181228",
-        "position_type": "1",
-        "order_status": "0",
-        "order_type": "0",
-        "order_quantity": "1",
-        "order_price": "6011.00000000000000000000",
-        "order_margin": "0.00016636167000000000",
-        "time": 1535925921000
-    },
-    ...
-]</code></pre>
+<pre><code>{
+        "response": "return order"
+}</code></pre>
 
 *** 
 

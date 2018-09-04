@@ -341,7 +341,7 @@ symbol | String | symbol | M |
 origin_order_number | String | origin_order_number(cancel order_id) | O | 
 
 **Request URL Example**
-<pre><code>https://api.nexybit.com/api/future/v1/order/orderhistories?page=0</code></pre>
+<pre><code>https://api.nexybit.com/api/future/v1/order</code></pre>
 
 ### Response
 Element | Type | Description 

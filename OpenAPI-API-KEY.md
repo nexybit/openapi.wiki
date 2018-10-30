@@ -63,7 +63,7 @@ content.jti | String | jti
 * GET https://backend.nexybit.com/api/v1/apiKey
 
 **HEADER**
-* authorization 
+* authorization (Login Api "Bearer " + access_token)
 
 **QUERY PARAMS**
 
@@ -107,7 +107,7 @@ content.endedAt | long | apikey endtime
 * POST https://backend.nexybit.com/api/v1/apiKey
 
 **HEADER**
-* authorization 
+* authorization (Login Api "Bearer " + access_token)
 
 **BODY PARAMS**
 
@@ -145,7 +145,7 @@ content.secret_key | String | secret_key
 * POST https://backend.nexybit.com/api/v1/apiKey/{seq}
 
 **HEADER**
-* authorization 
+* authorization (Login Api "Bearer " + access_token)
 
 **PATH VARIABLE**
 
@@ -185,7 +185,7 @@ content | Object |
 * DELETE https://backend.nexybit.com/api/v1/apiKey/{seq}
 
 **HEADER**
-* authorization 
+* authorization (Login Api "Bearer " + access_token)
 
 **PATH VARIABLE**
 

@@ -35,7 +35,7 @@
 * GET https://api.nexybit.com/api/spot/v1/accounts
 
 **HEADER**
-* authorization (Generate authentication token)
+* authorization : (Generate authentication token)
 
 **QUERY PARAMS**
 
@@ -151,7 +151,7 @@ updated_at | Long | updated_at
 * GET https://api.nexybit.com/api/spot/v1/order/openorders
 
 **HEADER**
-* authorization (Generate authentication token)
+* authorization : (Generate authentication token)
 
 **QUERY PARAMS**
 
@@ -236,7 +236,7 @@ updated_at | Long | updated_at
 * GET https://api.nexybit.com/api/spot/v1/order/histories
 
 **HEADER**
-* authorization (Generate authentication token)
+* authorization : (Generate authentication token)
 
 **QUERY PARAMS**
 
@@ -321,7 +321,7 @@ updated_at | Long | updated_at
 * POST https://api.nexybit.com/api/spot/v1/order
 
 **HEADER**
-* authorization (Generate authentication token)
+* authorization : (Generate authentication token)
 
 **BODY PARAMS**
 
@@ -354,7 +354,7 @@ order_id | String | order_id
 * DELETE https://api.nexybit.com/api/spot/v1/order
 
 **HEADER**
-* authorization (Generate authentication token)
+* authorization : (Generate authentication token)
 
 **BODY PARAMS**
 

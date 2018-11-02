@@ -146,6 +146,8 @@ updated_at | Long | updated_at
 
 ## OpenOrder List
 
+Returns open orders.
+
 ### Request
 **URL**
 * GET https://api.nexybit.com/api/spot/v1/order/openorders
@@ -168,31 +170,31 @@ Element | Type | Description
 --------|------|------------
 id | String | id
 message_type | String | message_type
-order_id | String | order_id
-symbol | String | symbol
+order_id | String | Order ID
+symbol | String | Coin symbol
 order_side | String | order_side
-order_quantity | String | order_quantity
-order_cancel_quantity | String | order_cancel_quantity
-order_price | String | order_price
+order_quantity | String | Initial ordered amount
+order_cancel_quantity | String | Cancelled order quantity
+order_price | String | Order price
 order_type | String | order_type
 origin_order_id | String | origin_order_id
-order_status | String | order_status
-reference_currency | String | reference_currency
-trade_currency | String | trade_currency
-order_fee_rate | String | order_fee_rate
+order_status | String | 0 : new order, 1 : new order, 2 : partial fill, 3 : filled, 4 : cancel
+reference_currency | String | Reference currency
+trade_currency | String | Trade currency
+order_fee_rate | String | Order fee rate
 order_unit_fee_amount | String | order_unit_fee_amount
 order_fee_amount | String | order_fee_amount
-order_amount | String | order_amount
-filled_price | String | filled_price
-filled_quantity | String | filled_quantity
-filled_amount | String | filled_amount
-filled_fee | String | filled_fee
-user_id | String | user_id
+order_amount | String | Order amount
+filled_price | String | Filled price
+filled_quantity | String | Filled quantity
+filled_amount | String | Filled amount
+filled_fee | String | Filled fee
+user_id | String | User ID
 account_type | String | account_type
-user_ip | String | user_ip
+user_ip | String | User IP
 order_exit | String | order_exit
-created_at | Long | created_at
-updated_at | Long | updated_at
+created_at | Long | Created time
+updated_at | Long | Updated time
 
 <pre><code>[
     {

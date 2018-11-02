@@ -372,10 +372,10 @@ symbol | String | symbol| M | EXC/BTC
 ### Response
 Element | Type | Description 
 --------|------|------------
-order_id | String | order_id
+origin_order_id | String | Returned the ID that was cancelled
 
 <pre><code>{
-    "order_id": "1"
+    "origin_order_id": "1"
 }</code></pre>
 
 ***

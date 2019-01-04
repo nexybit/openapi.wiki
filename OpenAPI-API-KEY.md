@@ -29,7 +29,7 @@ password | String | password | M |-
 otp_verification_code | String | otp code | O |-
 
 **Request URL Example**
-<pre><code>https://backend.nexybit.com/api/v1/apiKey</code></pre>
+<pre><code>https://backend.nexybit.com/auth/authenticate/code></pre>
 
 ### Response
 Element | Type | Description 
